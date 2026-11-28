@@ -36,7 +36,9 @@ My key objective was to comprehend how data is gathered, analysed and analysed w
  | Windows 11 | Monitoring of Windows security events |
  | Debian | Splunk SIEM |
 
- | Debian | Splunk SIEM |
+ ### Network Architecture
+
+ ![SOC Home Lab Architecture](SOC-Lab-Architecture.png)
 
  ## What Was Done
 
